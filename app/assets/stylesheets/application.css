@@ -1,3 +1,12 @@
+div class="input-group mb-3">
+  <select class="form-select" id="inputGroupSelect02">
+    <option selected>Choose...</option>
+    <option value="1"> "I'm going to work" </option>
+    <option value="2"> "How many ?"" </option>
+    <option value="3"> "Hey!"" </option>
+  </select>
+  <label class="input-group-text" for="inputGroupSelect02">Options</label>
+</div>
 /*
  * This is a manifest file that'll be compiled into application.css.
  *
