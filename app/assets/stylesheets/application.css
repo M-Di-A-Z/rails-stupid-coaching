@@ -1,12 +1,25 @@
-div class="input-group mb-3">
-  <select class="form-select" id="inputGroupSelect02">
-    <option selected>Choose...</option>
-    <option value="1"> "I'm going to work" </option>
-    <option value="2"> "How many ?"" </option>
-    <option value="3"> "Hey!"" </option>
-  </select>
-  <label class="input-group-text" for="inputGroupSelect02">Options</label>
-</div>
+
+
+/* #question{
+  margin: auto;
+  font-family: Arial, sans-serif;
+  background-color: bisque;
+  padding: 10px;
+
+} */
+
+.quotes {
+  border-left: 6px lightgray solid;
+  padding-left: 16px;
+  margin-left: 6px;
+}
+.bg-lightyellow{
+  background-color: burlywood
+}
+
+form{
+  border-radius: 10px;
+}
 /*
  * This is a manifest file that'll be compiled into application.css.
  *

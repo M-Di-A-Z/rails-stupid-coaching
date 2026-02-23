@@ -2,8 +2,12 @@
 
 <form action="answer" data-turbo="false">
   <label for="question">Ask your coach anything</label>
-  <input type="text" id="question" name="question">
-  <input type="submit" value="Ask!">
+  <div class="input-group mb-3">
+    <input id="question" name="question" type="text" class="form-control" placeholder="Recipient’s username" aria-label="Recipient’s username" aria-describedby="button-addon2">
+    <button class="btn btn-primary" type="submit" id="button-addon2">Ask!</button>
+  </div>
+  <%# <input type="text" id="question" name="question"> %>
+  <%# <input type="submit" value="Ask!"> %>
 </form>
 
 <%= link_to"Ask a new question", ask_path %>
